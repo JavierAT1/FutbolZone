@@ -2,7 +2,7 @@
 
 ## 1. Nombre de la aplicación y problema que resuelve
 
-**FutbolZone** será una aplicación móvil desarrollada en Flutter para aficionados al fútbol que desean consultar información de distintas competiciones desde un solo lugar. La aplicación permitirá revisar partidos, horarios, resultados y tablas de posiciones sin tener que visitar varias páginas. También permitirá guardar equipos y partidos favoritos para acceder rápidamente a ellos. Su objetivo es ofrecer una experiencia sencilla, organizada y personalizable para dar seguimiento al fútbol.
+**FutbolZone** será una aplicación móvil desarrollada en Flutter para aficionados al fútbol que desean consultar información de distintas competiciones desde un solo lugar. Actualmente, parte de la información futbolística está repartida entre diferentes plataformas y algunas aplicaciones incluyen publicidad frecuente o reservan ciertas funciones mediante suscripciones, lo que puede interrumpir la consulta o limitar el acceso. FutbolZone busca reunir partidos, horarios, resultados y tablas de posiciones en una experiencia sencilla, organizada y personalizable, con acceso directo a las funciones principales sin depender de múltiples aplicaciones. También permitirá guardar equipos y partidos favoritos para consultarlos rápidamente.
 
 ## 2. Usuario objetivo
 
